@@ -14883,5 +14883,18 @@
     "start_date_local": "2026-11-22T13:49:40Z",
     "type": "GravelRide",
     "year": 2026
+  },
+  {
+    "date": "2026-11-29",
+    "distance": 3842.9,
+    "elevation_gain": 277.0,
+    "id": "21165867028",
+    "moving_time": 6222.0,
+    "name": "Randonn\u00e9e le midi",
+    "raw_activity_type": "Hike",
+    "raw_type": "Hike",
+    "start_date_local": "2026-11-29T11:27:04Z",
+    "type": "Hike",
+    "year": 2026
   }
 ]
