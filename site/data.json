@@ -10331,6 +10331,15 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21286460266",
       "year": 2026
+    },
+    {
+      "date": "2026-12-12",
+      "hour": 12,
+      "name": "Trail le midi",
+      "subtype": "TrailRun",
+      "type": "TrailRun",
+      "url": "https://www.strava.com/activities/21318944977",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -19202,6 +19211,15 @@
           "distance": 681.9,
           "elevation_gain": 14.0,
           "moving_time": 228.0
+        },
+        "2026-12-12": {
+          "activity_ids": [
+            "21318944977"
+          ],
+          "count": 1,
+          "distance": 5362.0,
+          "elevation_gain": 128.0,
+          "moving_time": 1902.0
         }
       },
       "Walk": {
@@ -20081,7 +20099,7 @@
       }
     }
   },
-  "generated_at": "2026-12-12T07:19:51.933243+00:00",
+  "generated_at": "2026-12-13T05:46:35.909608+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/101971623",
   "repo": "JJayet/git-sweaty",
