@@ -10358,6 +10358,15 @@
       "type": "TrailRun",
       "url": "https://www.strava.com/activities/21355846498",
       "year": 2026
+    },
+    {
+      "date": "2026-12-16",
+      "hour": 10,
+      "name": "Randonn\u00e9e le matin",
+      "subtype": "Hike",
+      "type": "Hike",
+      "url": "https://www.strava.com/activities/21364645877",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -17607,6 +17616,15 @@
           "distance": 3842.9,
           "elevation_gain": 277.0,
           "moving_time": 6222.0
+        },
+        "2026-12-16": {
+          "activity_ids": [
+            "21364645877"
+          ],
+          "count": 1,
+          "distance": 4992.7,
+          "elevation_gain": 228.0,
+          "moving_time": 5331.0
         }
       },
       "Ride": {
@@ -20135,7 +20153,7 @@
       }
     }
   },
-  "generated_at": "2026-12-16T07:14:34.038511+00:00",
+  "generated_at": "2026-12-16T22:27:00.597361+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/101971623",
   "repo": "JJayet/git-sweaty",
