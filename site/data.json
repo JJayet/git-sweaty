@@ -10385,6 +10385,24 @@
       "type": "TrailRun",
       "url": "https://www.strava.com/activities/21422271408",
       "year": 2026
+    },
+    {
+      "date": "2026-12-25",
+      "hour": 10,
+      "name": "Course \u00e0 pied le matin",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21461771610",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-25",
+      "hour": 11,
+      "name": "Trail le midi",
+      "subtype": "TrailRun",
+      "type": "TrailRun",
+      "url": "https://www.strava.com/activities/21462338360",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -17982,6 +18000,15 @@
           "distance": 3940.0,
           "elevation_gain": 78.0,
           "moving_time": 2240.0
+        },
+        "2026-12-25": {
+          "activity_ids": [
+            "21461771610"
+          ],
+          "count": 1,
+          "distance": 5083.2,
+          "elevation_gain": 83.0,
+          "moving_time": 2753.0
         }
       },
       "TrailRun": {
@@ -19310,6 +19337,15 @@
           "distance": 10011.1,
           "elevation_gain": 407.0,
           "moving_time": 3988.0
+        },
+        "2026-12-25": {
+          "activity_ids": [
+            "21462338360"
+          ],
+          "count": 1,
+          "distance": 5095.6,
+          "elevation_gain": 122.0,
+          "moving_time": 1689.0
         }
       },
       "Walk": {
@@ -20189,7 +20225,7 @@
       }
     }
   },
-  "generated_at": "2026-12-24T20:23:18.867009+00:00",
+  "generated_at": "2026-12-25T20:20:06.567025+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/101971623",
   "repo": "JJayet/git-sweaty",

@@ -15000,5 +15000,31 @@
     "start_date_local": "2026-12-21T17:05:17Z",
     "type": "TrailRun",
     "year": 2026
+  },
+  {
+    "date": "2026-12-25",
+    "distance": 5083.2,
+    "elevation_gain": 83.0,
+    "id": "21461771610",
+    "moving_time": 2753.0,
+    "name": "Course \u00e0 pied le matin",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-25T10:16:52Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-25",
+    "distance": 5095.6,
+    "elevation_gain": 122.0,
+    "id": "21462338360",
+    "moving_time": 1689.0,
+    "name": "Trail le midi",
+    "raw_activity_type": "Run",
+    "raw_type": "TrailRun",
+    "start_date_local": "2026-12-25T11:25:29Z",
+    "type": "TrailRun",
+    "year": 2026
   }
 ]
