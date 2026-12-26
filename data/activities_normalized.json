@@ -15026,5 +15026,31 @@
     "start_date_local": "2026-12-25T11:25:29Z",
     "type": "TrailRun",
     "year": 2026
+  },
+  {
+    "date": "2026-12-26",
+    "distance": 5552.4,
+    "elevation_gain": 85.0,
+    "id": "21473444796",
+    "moving_time": 2033.0,
+    "name": "Course \u00e0 pied dans l'apr\u00e8s-midi",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-26T13:42:55Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-26",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21473694246",
+    "moving_time": 900.0,
+    "name": "GOWOD - Mobilit\u00e9 Quotidienne",
+    "raw_activity_type": "Yoga",
+    "raw_type": "Yoga",
+    "start_date_local": "2026-12-26T14:21:41Z",
+    "type": "Yoga",
+    "year": 2026
   }
 ]
