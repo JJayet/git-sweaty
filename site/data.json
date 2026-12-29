@@ -10439,6 +10439,24 @@
       "type": "Yoga",
       "url": "https://www.strava.com/activities/21498570636",
       "year": 2026
+    },
+    {
+      "date": "2026-12-29",
+      "hour": 14,
+      "name": "GOWOD - Mobilit\u00e9 Quotidienne",
+      "subtype": "Yoga",
+      "type": "Yoga",
+      "url": "https://www.strava.com/activities/21509910279",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-29",
+      "hour": 20,
+      "name": "Course \u00e0 pied en soir\u00e9e",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21514192291",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -18063,6 +18081,15 @@
           "distance": 5552.4,
           "elevation_gain": 85.0,
           "moving_time": 2033.0
+        },
+        "2026-12-29": {
+          "activity_ids": [
+            "21514192291"
+          ],
+          "count": 1,
+          "distance": 7724.9,
+          "elevation_gain": 94.0,
+          "moving_time": 2616.0
         }
       },
       "TrailRun": {
@@ -20293,11 +20320,20 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 1320.0
+        },
+        "2026-12-29": {
+          "activity_ids": [
+            "21509910279"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 1320.0
         }
       }
     }
   },
-  "generated_at": "2026-12-29T00:00:29.270633+00:00",
+  "generated_at": "2026-12-29T21:40:05.018249+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/101971623",
   "repo": "JJayet/git-sweaty",

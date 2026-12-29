@@ -15078,5 +15078,31 @@
     "start_date_local": "2026-12-28T16:27:56Z",
     "type": "Yoga",
     "year": 2026
+  },
+  {
+    "date": "2026-12-29",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21509910279",
+    "moving_time": 1320.0,
+    "name": "GOWOD - Mobilit\u00e9 Quotidienne",
+    "raw_activity_type": "Yoga",
+    "raw_type": "Yoga",
+    "start_date_local": "2026-12-29T14:48:42Z",
+    "type": "Yoga",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-29",
+    "distance": 7724.9,
+    "elevation_gain": 94.0,
+    "id": "21514192291",
+    "moving_time": 2616.0,
+    "name": "Course \u00e0 pied en soir\u00e9e",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-29T20:24:35Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
