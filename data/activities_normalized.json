@@ -15065,5 +15065,18 @@
     "start_date_local": "2026-12-27T12:49:02Z",
     "type": "EBikeRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-28",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21498570636",
+    "moving_time": 1320.0,
+    "name": "GOWOD - Mobilit\u00e9 Quotidienne",
+    "raw_activity_type": "Yoga",
+    "raw_type": "Yoga",
+    "start_date_local": "2026-12-28T16:27:56Z",
+    "type": "Yoga",
+    "year": 2026
   }
 ]
