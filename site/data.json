@@ -10475,6 +10475,24 @@
       "type": "Yoga",
       "url": "https://www.strava.com/activities/21526530628",
       "year": 2026
+    },
+    {
+      "date": "2027-01-01",
+      "hour": 13,
+      "name": "Course \u00e0 pied dans l'apr\u00e8s-midi",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21544961162",
+      "year": 2027
+    },
+    {
+      "date": "2027-01-01",
+      "hour": 16,
+      "name": "GOWOD - Mobilit\u00e9 Quotidienne",
+      "subtype": "Yoga",
+      "type": "Yoga",
+      "url": "https://www.strava.com/activities/21546511554",
+      "year": 2027
     }
   ],
   "aggregates": {
@@ -20359,9 +20377,33 @@
           "moving_time": 2640.0
         }
       }
+    },
+    "2027": {
+      "Run": {
+        "2027-01-01": {
+          "activity_ids": [
+            "21544961162"
+          ],
+          "count": 1,
+          "distance": 8510.0,
+          "elevation_gain": 110.0,
+          "moving_time": 3037.0
+        }
+      },
+      "Yoga": {
+        "2027-01-01": {
+          "activity_ids": [
+            "21546511554"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 900.0
+        }
+      }
     }
   },
-  "generated_at": "2026-12-31T21:08:34.463118+00:00",
+  "generated_at": "2027-01-01T21:31:15.831367+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/101971623",
   "repo": "JJayet/git-sweaty",
@@ -20476,6 +20518,7 @@
     2023,
     2024,
     2025,
-    2026
+    2026,
+    2027
   ]
 }

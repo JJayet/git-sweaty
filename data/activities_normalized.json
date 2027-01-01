@@ -15130,5 +15130,31 @@
     "start_date_local": "2026-12-30T21:12:49Z",
     "type": "Yoga",
     "year": 2026
+  },
+  {
+    "date": "2027-01-01",
+    "distance": 8510.0,
+    "elevation_gain": 110.0,
+    "id": "21544961162",
+    "moving_time": 3037.0,
+    "name": "Course \u00e0 pied dans l'apr\u00e8s-midi",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2027-01-01T13:54:45Z",
+    "type": "Run",
+    "year": 2027
+  },
+  {
+    "date": "2027-01-01",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21546511554",
+    "moving_time": 900.0,
+    "name": "GOWOD - Mobilit\u00e9 Quotidienne",
+    "raw_activity_type": "Yoga",
+    "raw_type": "Yoga",
+    "start_date_local": "2027-01-01T16:44:05Z",
+    "type": "Yoga",
+    "year": 2027
   }
 ]
